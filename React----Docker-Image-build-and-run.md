@@ -19,7 +19,7 @@ sudo docker run -i -t -v ${PWD}:/app -v /app/node_modules -p 1401:1400 --rm reac
 
 5432 포트가 사용 중인지 여부 확인하기 : sudo lsof -i :5432
 
-docker ps -a 
+실행 중 Container image 보기 : docker ps -a 
 CONTAINER ID        IMAGE               COMMAND             CREATED             STATUS              PORTS               NAMES
 
 실행 중인 docker stop(정지)
