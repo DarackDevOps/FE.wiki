@@ -1,0 +1,17 @@
+React -> Docker Image build and run 
+
+ref [참조]
+(https://chaewonkong.github.io/posts/dockerizing-react-app.html)
+
+(https://velog.io/@pop8682/Docker-Cannot-connect-to-the-Docker-daemon-at-unixvarrundocker.sock.-Is-the-docker-daemon-running-%EC%97%90%EB%9F%AC-%ED%95%B4%EA%B2%B0)
+
+(https://subicura.com/2017/02/10/docker-guide-for-beginners-create-image-and-deploy.html)
+
+리눅스에 도커 설치 방법
+curl -fsSL https://get.docker.com/ | sudo sh
+
+설치 확인
+docker version
+
+run 명령어
+sudo docker run -i -t -v ${PWD}:/app -v /app/node_modules -p 1401:1400 --rm react-dockerize:dev
