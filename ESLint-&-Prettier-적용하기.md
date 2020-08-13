@@ -11,11 +11,5 @@ Prettier - 코드 스타일 자동 정리 도구
   "tabWidth": 2
 }
 `
-{
-  "singleQuote": true,
-  "semi": true,
-  "useTabs": false,
-  "tabWidth": 2
-}
 
 4. 매번 귀찮으니깐 파일>기본설정>설정 메뉴에서 "format on save" 검색해서 체크.
