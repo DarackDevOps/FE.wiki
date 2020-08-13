@@ -13,6 +13,9 @@ curl -fsSL https://get.docker.com/ | sudo sh
 설치 확인
 docker version
 
+build 명령어
+docker build -t react-dockerize:dev .
+
 run 명령어
 sudo docker run -i -t -v ${PWD}:/app -v /app/node_modules -p 1401:1400 --rm react-dockerize:dev
 
