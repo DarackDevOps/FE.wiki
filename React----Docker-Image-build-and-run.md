@@ -25,7 +25,7 @@ sudo docker run -itd ${PWD}:/app -v /app/node_modules -p 1401:1400 --rm react-do
 
 실행 중 Container image 보기 > docker ps -a 
 
-출력 시 예시>
+docker ps -a 후 예시>
 CONTAINER ID        IMAGE               COMMAND             CREATED             STATUS              PORTS               NAMES
 
 실행 중인 docker stop(정지) > sudo docker stop {container id)
