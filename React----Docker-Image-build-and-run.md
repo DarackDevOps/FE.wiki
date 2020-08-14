@@ -19,13 +19,14 @@ docker build -t react-dockerize:dev .
 run 명령어
 sudo docker run -i -t -v ${PWD}:/app -v /app/node_modules -p 1401:1400 --rm react-dockerize:dev
 
-(띄어쓰기 왜 안돼)-(-itd)
+sudo docker run -itd ${PWD}:/app -v /app/node_modules -p 1401:1400 --rm react-dockerize:dev
 
 5432 포트가 사용 중인지 여부 확인하기 : sudo lsof -i :5432
 
 실행 중 Container image 보기 : docker ps -a 
 
+출력 시 예시>
 CONTAINER ID        IMAGE               COMMAND             CREATED             STATUS              PORTS               NAMES
 
-실행 중인 docker stop(정지)
+실행 중인 docker stop(정지) >
 sudo docker stop {container id)
