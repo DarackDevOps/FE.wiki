@@ -17,7 +17,6 @@ build 명령어 >
 docker build -t react-dockerize:dev .
 
 run 명령어>
-
 sudo docker run -i -t -v ${PWD}:/app -v /app/node_modules -p 1401:1400 --rm react-dockerize:devㅂ
 
 sudo docker run -itd ${PWD}:/app -v /app/node_modules -p 1401:1400 --rm react-dockerize:dev
@@ -29,5 +28,4 @@ sudo docker run -itd ${PWD}:/app -v /app/node_modules -p 1401:1400 --rm react-do
 출력 시 예시>
 CONTAINER ID        IMAGE               COMMAND             CREATED             STATUS              PORTS               NAMES
 
-실행 중인 docker stop(정지) >
-sudo docker stop {container id)
+실행 중인 docker stop(정지) > sudo docker stop {container id)
